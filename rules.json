@@ -39,9 +39,9 @@
       "allowedVersions": "<10"
     },
     {
-      "description": "Node.js types follow the runtime major: Node 26 in every repository. Repositories do not override this rule.",
+      "description": "Node.js types follow the runtime: Node 26 in every repository, written \">=26\" everywhere (agent-kit versions rule). Repositories do not override this rule.",
       "matchPackageNames": ["@types/node"],
-      "allowedVersions": "^26"
+      "allowedVersions": ">=26"
     },
     {
       "description": "TypeScript stays on 5.x: the toolchain (ts-jest, typescript-eslint, NestJS, webpack) is not moved to 6.x yet.",
@@ -49,9 +49,9 @@
       "allowedVersions": "<6"
     },
     {
-      "description": "Node.js is 26 in every repository (.nvmrc, engines, Docker images, CI node-version); a repository on an older line gets a PR to 26. Repositories do not override this rule.",
+      "description": "Node.js is 26 in every repository (.nvmrc, engines, Docker images, CI node-version), written \">=26\" everywhere (agent-kit versions rule); a repository on an older line gets a PR to 26, and a new major waits for dashboard approval. Repositories do not override this rule.",
       "matchPackageNames": ["node"],
-      "allowedVersions": "^26"
+      "allowedVersions": ">=26"
     },
     {
       "matchPackageNames": ["cron"],
@@ -108,7 +108,7 @@
       "Remove this once https://github.com/npm/cli/issues/9800 is fixed in a released npm 12."
     ],
     "constraints": {
-      "node": "^26",
+      "node": ">=26",
       "npm": "<12"
     }
   },
