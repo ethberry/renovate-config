@@ -39,11 +39,6 @@
       "allowedVersions": "<10"
     },
     {
-      "description": "@nestjs-redis/* 2.0.1 lists its \"development\" export condition (./src/index.ts, not in the package) first, so Vitest, which resolves with that condition, fails every import; 2.0.0 lists it after \"import\". Excluded until upstream fixes it: https://github.com/CSenshi/nestjs-redis/issues/28",
-      "matchPackageNames": ["@nestjs-redis/**"],
-      "allowedVersions": "!/^2\\.0\\.1$/"
-    },
-    {
       "description": "Node.js types follow the runtime: Node 26 in every repository, written \">=26\" everywhere (agent-kit versions rule). Repositories do not override this rule.",
       "matchPackageNames": ["@types/node"],
       "allowedVersions": ">=26"
